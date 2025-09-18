@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nyay Saral - Legal Document Demystifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Nyay Saral ⚖️</h1>
+        <p>Your AI assistant for understanding complex legal documents.</p>
+    </header>
+    <main>
+        <div class="container">
+            <div class="input-section">
+                <h2>Paste Your Legal Text Here</h2>
+                <textarea id="legal-text-input" placeholder="Copy and paste the text from your rental agreement or other legal document..."></textarea>
+                <button id="process-button">Demystify Document</button>
+            </div>
+            <div class="output-section">
+                <div id="loading-spinner" class="hidden"></div>
+                <div id="results-container">
+                    </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>A 5th Semester NLP Project</p>
+    </footer>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
